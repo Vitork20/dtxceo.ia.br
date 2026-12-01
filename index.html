@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DTX CEO — BI para logística e operação</title>
+  <meta name="description" content="DTX CEO transforma dores operacionais em indicadores de lucratividade, controle e decisão. Margem por cliente, armazenagem, validade, frota e carteira em um só painel.">
+  <meta name="theme-color" content="#030b1a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <canvas id="network" aria-hidden="true"></canvas>
+  <div class="grid-floor" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="logo" aria-label="DTX CEO">
+        <svg viewBox="0 0 120 44" class="logo__mark" aria-hidden="true">
+          <defs>
+            <linearGradient id="lg" x1="0" x2="1">
+              <stop offset="0" stop-color="#25e3ff"/><stop offset="1" stop-color="#1f7bff"/>
+            </linearGradient>
+          </defs>
+          <text x="2" y="32" font-family="Inter, sans-serif" font-weight="800" font-style="italic" font-size="34" fill="#fff">DTX</text>
+          <path d="M4 38 C 40 46, 80 40, 116 14" stroke="url(#lg)" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        </svg>
+        <span class="logo__ceo">CEO</span>
+      </a>
+      <nav class="nav__links">
+        <a href="#modulos">Módulos</a>
+        <a href="#painel">Painel</a>
+        <a href="#como">Como funciona</a>
+      </nav>
+      <a href="#contato" class="btn btn--sm">Agendar demo</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="hero__text">
+        <span class="tag reveal"><span class="dot"></span> Business Intelligence para operação</span>
+        <h1 class="reveal">Onde a sua operação <span class="grad">ganha, perde</span> e pode evoluir.</h1>
+        <p class="lead reveal">O <strong>DTX CEO</strong> transforma dores operacionais em indicadores de lucratividade, controle e decisão — em poucos minutos, não em meses.</p>
+        <div class="hero__cta reveal">
+          <a href="#contato" class="btn">Vamos conversar? <span class="arrow">→</span></a>
+          <a href="#painel" class="btn btn--ghost">Ver o painel</a>
+        </div>
+        <ul class="hero__stats reveal">
+          <li><b data-count="5">0</b><span>módulos de decisão</span></li>
+          <li><b data-count="10" data-prefix="Top ">0</b><span>rankings prontos</span></li>
+          <li><b data-count="24" data-suffix="/7">0</b><span>dados atualizados</span></li>
+        </ul>
+      </div>
+
+      <!-- Dashboard mock -->
+      <div class="laptop reveal" id="painel-hero">
+        <div class="screen">
+          <div class="scanline" aria-hidden="true"></div>
+          <div class="dash__head">
+            <span class="dash__brand">DTX <small>CEO</small></span>
+            <span class="dash__sep"></span>
+            <span class="dash__client">Sua Empresa<br><small>Painel executivo</small></span>
+            <span class="live"><i></i>AO VIVO</span>
+          </div>
+          <div class="kpis">
+            <div class="kpi"><small>Contratos MC</small><b class="up" data-count="18.6" data-dec="1" data-prefix="+" data-suffix="%">0</b></div>
+            <div class="kpi"><small>Armazenagem</small><b data-count="6.4" data-dec="1" data-suffix=" dias">0</b></div>
+            <div class="kpi"><small>Vencimento</small><b class="warn" data-count="12" data-suffix=" itens">0</b></div>
+            <div class="kpi"><small>Frota custo/km</small><b data-count="5.21" data-dec="2" data-prefix="R$ ">0</b></div>
+            <div class="kpi"><small>Margem média</small><b class="up" data-count="24.8" data-dec="1" data-suffix="%">0</b></div>
+          </div>
+          <div class="dash__body">
+            <div class="panel">
+              <small class="panel__title">Ranking Top 10 — Lucratividade</small>
+              <ol class="rank">
+                <li><span>Cliente A</span><i style="--w:96%"></i></li>
+                <li><span>Cliente B</span><i style="--w:82%"></i></li>
+                <li><span>Cliente C</span><i style="--w:70%"></i></li>
+                <li><span>Cliente D</span><i style="--w:58%"></i></li>
+                <li><span>Cliente E</span><i style="--w:44%"></i></li>
+              </ol>
+            </div>
+            <div class="panel">
+              <small class="panel__title">Evolução da MC</small>
+              <svg viewBox="0 0 200 110" class="chart" preserveAspectRatio="none">
+                <defs>
+                  <linearGradient id="barg" x1="0" y1="1" x2="0" y2="0">
+                    <stop offset="0" stop-color="#1f7bff"/><stop offset="1" stop-color="#25e3ff"/>
+                  </linearGradient>
+                </defs>
+                <g class="bars">
+                  <rect x="10" y="80" width="18" height="30" style="--d:0"/>
+                  <rect x="40" y="70" width="18" height="40" style="--d:1"/>
+                  <rect x="70" y="62" width="18" height="48" style="--d:2"/>
+                  <rect x="100" y="54" width="18" height="56" style="--d:3"/>
+                  <rect x="130" y="40" width="18" height="70" style="--d:4"/>
+                  <rect x="160" y="22" width="18" height="88" style="--d:5"/>
+                </g>
+                <polyline class="line" points="19,62 49,56 79,52 109,40 139,30 169,8"/>
+                <circle class="pulse" cx="169" cy="8" r="3"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="laptop__base"></div>
+      </div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>MC POR CLIENTE</span><span>ARMAZENAGEM SEM COBRANÇA</span><span>VALIDADE DE PRODUTOS</span><span>CUSTO POR KM</span><span>TOP 10 CONTRATOS</span><span>CARTEIRA DE CLIENTES</span><span>RECEITA RECUPERADA</span>
+        <span>MC POR CLIENTE</span><span>ARMAZENAGEM SEM COBRANÇA</span><span>VALIDADE DE PRODUTOS</span><span>CUSTO POR KM</span><span>TOP 10 CONTRATOS</span><span>CARTEIRA DE CLIENTES</span><span>RECEITA RECUPERADA</span>
+      </div>
+    </div>
+
+    <!-- MODULES -->
+    <section class="section container" id="modulos">
+      <header class="section__head reveal">
+        <span class="tag">Onde gerar valor imediato</span>
+        <h2>Cinco perguntas que todo CEO <span class="grad">deveria responder em segundos</span></h2>
+      </header>
+
+      <div class="cards">
+        <article class="card reveal">
+          <span class="card__num">01</span>
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48"><path d="M6 40V30M14 40V24M22 40V18"/><path d="M4 22 18 10l6 5 14-11"/><path d="M33 4h6v6"/><rect x="28" y="22" width="16" height="20" rx="2"/><path d="M32 28h8M32 32h8M32 36h5"/></svg>
+          </div>
+          <h3>MC por cliente e contrato</h3>
+          <p>Quais contratos geram mais lucratividade — e quais estão consumindo margem?</p>
+          <p class="card__out"><b>Ranking Top 10</b> dos contratos mais lucrativos.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__num">02</span>
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48"><path d="M4 20 24 8l20 12v20H4z"/><path d="M10 40V24h20v16"/><rect x="13" y="30" width="6" height="5"/><rect x="21" y="30" width="6" height="5"/><circle cx="37" cy="36" r="7"/><path d="M37 32v4l3 2"/></svg>
+          </div>
+          <h3>Armazenagem sem cobrança</h3>
+          <p>Cargas paradas no depósito sem gerar receita.</p>
+          <p class="card__out"><b>Tempo armazenado</b>, valor perdido e oportunidades de cobrança.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__num">03</span>
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48"><rect x="4" y="8" width="30" height="28" rx="3"/><path d="M4 16h30M12 4v8M26 4v8"/><path d="M10 22h4M18 22h4M10 28h4"/><path d="M36 24 46 42H26z"/><path d="M36 31v5M36 39v.5"/></svg>
+          </div>
+          <h3>Validade dos produtos</h3>
+          <p>Mercadorias próximas do vencimento ou já vencidas no estoque.</p>
+          <p class="card__out"><b>Top 10</b> itens mais próximos da validade.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__num">04</span>
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48"><path d="M3 12h24v20H3z"/><path d="M27 18h8l5 7v7h-13"/><circle cx="10" cy="34" r="4"/><circle cx="33" cy="34" r="4"/><ellipse cx="40" cy="38" rx="6" ry="2.5"/><path d="M34 38v4c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5v-4"/></svg>
+          </div>
+          <h3>Gestão de frota</h3>
+          <p>Custos por caminhão e por motorista, com custo por km em tempo real.</p>
+          <p class="card__out"><b>Top 10</b> caminhões mais lucrativos.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__num">05</span>
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48"><circle cx="14" cy="12" r="5"/><circle cx="30" cy="10" r="5"/><path d="M4 32c0-6 4-10 10-10s10 4 10 10M22 28c1-5 4-8 8-8 5 0 8 3 9 7"/><circle cx="38" cy="36" r="8"/><path d="M40 32.5h-3a1.8 1.8 0 0 0 0 3.5h2a1.8 1.8 0 0 1 0 3.5h-3M38 31v1.5M38 39.5V41"/></svg>
+          </div>
+          <h3>Carteira de clientes</h3>
+          <p>Quais clientes trazem mais resultado e quais merecem renegociação?</p>
+          <p class="card__out"><b>Ranking Top 10</b> dos clientes mais lucrativos.</p>
+        </article>
+
+        <article class="card card--cta reveal">
+          <span class="card__num">+</span>
+          <h3>Seu indicador crítico</h3>
+          <p>Cada operação tem sua dor. O DTX CEO conecta seus dados e entrega o indicador que importa para o seu negócio.</p>
+          <a href="#contato" class="link">Falar com especialista →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- LIVE PANEL -->
+    <section class="section container" id="painel">
+      <header class="section__head reveal">
+        <span class="tag">Painel executivo</span>
+        <h2>Dados que viram <span class="grad">decisão</span>, não planilha</h2>
+      </header>
+
+      <div class="live-grid reveal">
+        <div class="live-card live-card--wide">
+          <div class="live-card__top"><small>Margem de contribuição — últimos 12 meses</small><span class="live"><i></i>tempo real</span></div>
+          <canvas id="mcChart" height="220"></canvas>
+        </div>
+        <div class="live-card">
+          <small>Receita recuperada (armazenagem)</small>
+          <b class="big" data-count="184320" data-prefix="R$ " data-sep="1">0</b>
+          <div class="gauge"><svg viewBox="0 0 120 70"><path class="gauge__bg" d="M10 60a50 50 0 0 1 100 0"/><path class="gauge__fg" d="M10 60a50 50 0 0 1 100 0"/></svg><span>72% da meta</span></div>
+        </div>
+        <div class="live-card">
+          <small>Alertas de validade</small>
+          <ul class="alerts">
+            <li><i class="r"></i>Lote 4471 — vence em 2 dias</li>
+            <li><i class="y"></i>Lote 3902 — vence em 6 dias</li>
+            <li><i class="y"></i>Lote 3877 — vence em 9 dias</li>
+            <li><i class="g"></i>9 lotes dentro do prazo</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW -->
+    <section class="section container" id="como">
+      <header class="section__head reveal">
+        <span class="tag">Como funciona</span>
+        <h2>Do dado bruto à decisão em <span class="grad">três passos</span></h2>
+      </header>
+      <ol class="steps">
+        <li class="reveal"><span class="steps__n">1</span><h3>Conectamos</h3><p>ERP, TMS, WMS, planilhas e sistemas de frota. Sem trocar o que você já usa.</p></li>
+        <li class="reveal"><span class="steps__n">2</span><h3>Modelamos</h3><p>Regras de margem, custos e receita desenhadas para a realidade da sua operação.</p></li>
+        <li class="reveal"><span class="steps__n">3</span><h3>Você decide</h3><p>Painéis e rankings prontos para a diretoria, no computador ou no celular.</p></li>
+      </ol>
+    </section>
+
+    <!-- CTA -->
+    <section class="section container" id="contato">
+      <div class="cta reveal">
+        <div class="cta__icon">
+          <svg viewBox="0 0 64 64"><rect x="6" y="8" width="52" height="36" rx="2"/><circle cx="32" cy="26" r="11"/><circle cx="32" cy="26" r="6"/><circle cx="32" cy="26" r="1.5"/><path d="M32 26 46 12M42 12h4v4M20 44l-6 14M44 44l6 14M32 44v8"/></svg>
+        </div>
+        <div class="cta__text">
+          <h2>Em poucos minutos, o <span class="grad">DTX CEO</span> pode mostrar onde a sua empresa ganha, perde e pode evoluir.</h2>
+          <p>Uma apresentação prática, focada em resultado, controle e novas oportunidades de receita.</p>
+        </div>
+        <a class="btn btn--lg" href="mailto:contato@dtxceo.ia.br?subject=Quero%20uma%20demonstra%C3%A7%C3%A3o%20do%20DTX%20CEO">Vamos conversar? <span class="arrow">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>© <span id="year"></span> DTX CEO · Inteligência para decisão</span>
+    <span class="mono">dtxceo.ia.br</span>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
